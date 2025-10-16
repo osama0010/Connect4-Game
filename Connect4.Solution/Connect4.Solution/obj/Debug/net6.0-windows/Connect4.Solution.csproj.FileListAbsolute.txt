@@ -1,0 +1,16 @@
+X:\ITI\08 Adv C#\Connect4.Solution\Connect4.Solution\obj\Debug\net6.0-windows\Connect4.Solution.Form1.resources
+X:\ITI\08 Adv C#\Connect4.Solution\Connect4.Solution\obj\Debug\net6.0-windows\Connect4.Solution.csproj.GenerateResource.cache
+X:\ITI\08 Adv C#\Connect4.Solution\Connect4.Solution\obj\Debug\net6.0-windows\Connect4.Solution.GeneratedMSBuildEditorConfig.editorconfig
+X:\ITI\08 Adv C#\Connect4.Solution\Connect4.Solution\obj\Debug\net6.0-windows\Connect4.Solution.AssemblyInfoInputs.cache
+X:\ITI\08 Adv C#\Connect4.Solution\Connect4.Solution\obj\Debug\net6.0-windows\Connect4.Solution.AssemblyInfo.cs
+X:\ITI\08 Adv C#\Connect4.Solution\Connect4.Solution\obj\Debug\net6.0-windows\Connect4.Solution.csproj.CoreCompileInputs.cache
+X:\ITI\08 Adv C#\Connect4.Solution\Connect4.Solution\bin\Debug\net6.0-windows\Connect4.Solution.exe
+X:\ITI\08 Adv C#\Connect4.Solution\Connect4.Solution\bin\Debug\net6.0-windows\Connect4.Solution.deps.json
+X:\ITI\08 Adv C#\Connect4.Solution\Connect4.Solution\bin\Debug\net6.0-windows\Connect4.Solution.runtimeconfig.json
+X:\ITI\08 Adv C#\Connect4.Solution\Connect4.Solution\bin\Debug\net6.0-windows\Connect4.Solution.dll
+X:\ITI\08 Adv C#\Connect4.Solution\Connect4.Solution\bin\Debug\net6.0-windows\Connect4.Solution.pdb
+X:\ITI\08 Adv C#\Connect4.Solution\Connect4.Solution\obj\Debug\net6.0-windows\Connect4.Solution.dll
+X:\ITI\08 Adv C#\Connect4.Solution\Connect4.Solution\obj\Debug\net6.0-windows\refint\Connect4.Solution.dll
+X:\ITI\08 Adv C#\Connect4.Solution\Connect4.Solution\obj\Debug\net6.0-windows\Connect4.Solution.pdb
+X:\ITI\08 Adv C#\Connect4.Solution\Connect4.Solution\obj\Debug\net6.0-windows\Connect4.Solution.genruntimeconfig.cache
+X:\ITI\08 Adv C#\Connect4.Solution\Connect4.Solution\obj\Debug\net6.0-windows\ref\Connect4.Solution.dll
